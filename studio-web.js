@@ -5,7 +5,7 @@ shelf:'M4 4v16M9 4v16M14 5l5 15',palette:'M12 3a9 9 0 100 18c4 0-1-6 4-6h2c6 0 3
 gear:'M10 2h4l.6 2.4 2 .9L19 4l2 4-2 1.8v4.4l2 1.8-2 4-2.4-1.3-2 .9L14 22h-4l-.6-2.4-2-.9L5 20l-2-4 2-1.8V9.8L3 8l2-4 2.4 1.3 2-.9zM15.5 12a3.5 3.5 0 11-7 0 3.5 3.5 0 117 0',
 spark:'M10 4l2.5 7L19 13l-6.5 2L10 22l-2.5-7L1 13l6.5-2zM19 2v6m-3-3h6',vertical:'M6 2h12v20H6zM11 19h2',
 clock:'M21 12a9 9 0 11-18 0 9 9 0 1118 0M12 7v5l3 2',repeat:'M3 11V9a3 3 0 013-3h14l-3-3m3 3-3 3M21 13v2a3 3 0 01-3 3H4l3 3m-3-3 3-3',
-chevron:'M9 6l6 6-6 6',arrow:'M3 12h17m-6-6 6 6-6 6',download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+chevron:'M9 6l6 6-6 6',arrow:'M3 12h17m-6-6 6 6-6 6',download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',copy:'M9 9h11v11H9zM15 5H5v10',
 monitor:'M2 4h20v13H2zM12 17v4m-4 0h8',x:'M6 6l12 12M18 6L6 18',search:'M17 10a7 7 0 11-14 0 7 7 0 1114 0M15 15l6 6'}
 all('[data-i]').forEach(i=>{if(icons[i.dataset.i])i.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[i.dataset.i]+'"/></svg>'})
 const text=(id,val)=>{if($(id))$(id).textContent=val},el=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t})
@@ -46,11 +46,17 @@ function gallery(){
 $('search').oninput=gallery
 fetch('./catalog.json').then(r=>r.json()).then(d=>{films=d.films||[];gallery()}).catch(()=>{})
 fetch('./bios.json').then(r=>r.json()).then(kit=>{
- text('handle',kit.handle)
- for(const [name,bio] of Object.entries(kit.bios)){
-  const panel=el('article',''),head=el('div',''),copy=el('button','Copy bio')
-  panel.className='panel';head.className='row';copy.className='ghost'
-  copy.onclick=async()=>{try{await navigator.clipboard.writeText(bio);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy bio',1300)}catch{copy.textContent='Select text'}}
-  head.append(el('h2',name),copy);panel.append(head,el('p',bio));$('bios').append(panel)
- }
+  text('handle',kit.handle)
+  for(const [name,bio] of Object.entries(kit.bios)){
+    const panel=el('article',''),head=el('div',''),copy=el('button','Copy bio')
+    panel.className='panel';head.className='row';copy.className='ghost'
+    copy.onclick=async()=>{try{await navigator.clipboard.writeText(bio);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy bio',1300)}catch{copy.textContent='Select text'}}
+    head.append(el('h2',name),copy);panel.append(head,el('p',bio));$('bios').append(panel)
+  }
 }).catch(()=>{})
+const cp=$('copyline')
+if(cp){const line=$('oneliner').textContent.trim()
+cp.onclick=async()=>{const s=cp.querySelector('span')
+try{await navigator.clipboard.writeText(line);s.textContent='Copied'}
+catch{s.textContent='Select & copy'}
+setTimeout(()=>s.textContent='Copy',1400)}}

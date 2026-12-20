@@ -20,15 +20,17 @@
 <div class="hero-copy">
 <div class="eyebrow"><i data-i="spark"></i> ONE-CLICK STUDIO · MAC &amp; WINDOWS</div>
 <h1>Make Roblox shorts</h1>
-<p id="heroNote">Download once, double-click to launch. Same 1080p quality on MacBook &amp; PC.</p>
+<p id="heroNote">Paste one line on Mac, double-click on Windows. Same 1080p quality everywhere.</p>
 <div id="specs"><span><i data-i="vertical"></i>9:16</span><b></b>1080p<b></b><span><i data-i="clock"></i>~1 min</span></div>
 <a class="primary" id="run" href="./Studio-Shareable.zip" download="Studio-Shareable.zip" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px"><i data-i="download"></i><span>Download Studio (.zip)</span></a>
 </div></article>
 <article class="panel schedule">
-<div class="row"><h2><i data-i="repeat"></i>How to start (1 click)</h2></div>
-<p id="dailyNote" style="margin-top:10px;line-height:1.55"><strong>MacBook:</strong> Unzip, then double-click <code>Open Studio.command</code>.<br><strong>Windows:</strong> Unzip, then double-click <code>Open Studio.cmd</code>.</p>
+<div class="row"><h2><i data-i="repeat"></i>Mac setup — 1 line, zero permission pop-ups</h2></div>
+<p style="margin-top:10px;line-height:1.55">Press <kbd>⌘</kbd><kbd>Space</kbd>, type <strong>Terminal</strong>, hit Enter, then paste:</p>
+<div class="oneline"><code id="oneliner">curl -fsSL https://zeyy21.github.io/plotbrick-studio/mac-setup.sh | bash</code><button id="copyline" class="ghost" type="button"><i data-i="copy"></i><span>Copy</span></button></div>
+<p style="margin-top:10px;line-height:1.55"><strong>Windows:</strong> unzip the <a href="./Studio-Shareable.zip" download>download</a>, then double-click <code>Open Studio.cmd</code>.</p>
 <div class="when" style="margin-top:14px">
-<div><small>First launch</small><strong style="font-size:1.15rem">Auto-installs everything &amp; opens the dashboard</strong></div>
+<div><small>First run</small><strong style="font-size:1.15rem">Installs everything itself, then opens the dashboard</strong></div>
 </div>
 <div class="row destination"><span>Your own channel</span><button id="destination"><i data-i="gear"></i><span>Mac &amp; PC guide</span><i data-i="chevron"></i></button></div>
 </article>
@@ -53,10 +55,9 @@
 <footer class="wrap row"><span><i data-i="monitor"></i>Rendering &amp; AI run locally after download · Zero secrets in this site</span></footer>
 <dialog id="modal" aria-labelledby="setTitle"><div class="row dialoghead"><h2 id="setTitle">Quick setup (Mac &amp; Windows)</h2><button class="icon" data-close aria-label="Close"><i data-i="x"></i></button></div>
 <div class="fields">
-<p><strong>1. Download &amp; unzip</strong> <a href="./Studio-Shareable.zip" download>Studio-Shareable.zip</a> (0.5 MB, no secrets or API keys).</p>
-<p><strong>2. Double-click the launcher:</strong><br>
-• <strong>MacBook:</strong> <code>Open Studio.command</code> <em>(first time: right-click → Open if macOS asks)</em>. Auto-installs Homebrew tools, Python, models, native Metal music engine, and opens the dashboard.<br>
-• <strong>Windows:</strong> <code>Open Studio.cmd</code>. Auto-runs setup and opens the dashboard.</p>
+<p><strong>1. MacBook:</strong> open <strong>Terminal</strong> (⌘+Space → type Terminal) and paste this one line — it downloads, installs everything, and opens the dashboard. No permission errors possible:<br>
+<code>curl -fsSL https://zeyy21.github.io/plotbrick-studio/mac-setup.sh | bash</code></p>
+<p><strong>2. Windows:</strong> unzip <a href="./Studio-Shareable.zip" download>Studio-Shareable.zip</a> (0.5 MB, no secrets or API keys) and double-click <code>Open Studio.cmd</code>.</p>
 <p><strong>3. Add your own channel &amp; keys:</strong><br>
 • Edit <code>channel/profile.json</code> for your channel name, handle, hashtags &amp; series description.<br>
 • Paste your free-tier Gemini API key &amp; Buffer key inside the local dashboard's <strong>Settings</strong> (stored in macOS Keychain or Windows DPAPI).</p>
