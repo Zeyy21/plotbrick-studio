@@ -1,0 +1,206 @@
+{
+  "title": "Pip begged me to pick the smaller chest",
+  "opening": "Pip begged me to pick the smaller chest.",
+  "question": "Why did I choose the red chest when I thought Pip wanted me to lose?",
+  "answer": "I picked the red chest because Pip pointed me toward the metal sound and we both needed the gold key inside to get home.",
+  "hooks": [
+    "Pip begged me to pick the smaller chest. It sounded like a trap.",
+    "I trusted Pip with our only key and almost lost everything.",
+    "The tiny red box hid the one thing we needed."
+  ],
+  "arc": {
+    "want": "to open the bigger blue chest for myself",
+    "fear": "falling for one of Pip's classic pranks and getting stuck here forever",
+    "mistakenBelief": "Pip wanted me to pick wrong so he could laugh at my mistake",
+    "evidence": "Pip's hint about the metallic sound proved he was trying to save our trip",
+    "choice": "choose the small red chest anyway because I trust him",
+    "payoff": "we found the single gold key we both need to get home"
+  },
+  "scenes": [
+    {
+      "shot": "boxes",
+      "speaker": "lead",
+      "line": "Pip begged me to pick the smaller chest.",
+      "delivery": "surprised",
+      "phase": "hook",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "One pick. The gold key inside one box gets us home.",
+      "delivery": "urgent",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "Hey, just listen to the metal this time. Please.",
+      "delivery": "hushed",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "You traded our last spare brick for lunch yesterday. I was nervous.",
+      "delivery": "suspicious",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "bluebox",
+      "speaker": "lead",
+      "line": "The blue chest was bigger. I wanted to choose it.",
+      "delivery": "dry",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "bluebox",
+      "speaker": "lead",
+      "line": "I gave it a shake. A dull wooden thud.",
+      "delivery": "dry",
+      "phase": "test",
+      "action": "thud",
+      "anchor": "shake|thud",
+      "cue": "none"
+    },
+    {
+      "shot": "redbox",
+      "speaker": "lead",
+      "line": "The little red one looked like a bad bet.",
+      "delivery": "warm",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "What sound does a loose coin make when you shake it?",
+      "delivery": "warm",
+      "phase": "test",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "redbox",
+      "speaker": "lead",
+      "line": "I shook the red box and heard a tiny jingle.",
+      "delivery": "surprised",
+      "phase": "test",
+      "action": "jingle",
+      "anchor": "shook|jingle",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "I suspected a trick. I was scared of looking foolish again.",
+      "delivery": "suspicious",
+      "phase": "setback",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "We both need that key to get our tiny house back.",
+      "delivery": "urgent",
+      "phase": "choice",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "boxes",
+      "speaker": "lead",
+      "line": "I finally understood why Pip cared which box I opened.",
+      "delivery": "warm",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "I'm picking the red chest because you said so.",
+      "delivery": "warm",
+      "phase": "choice",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "redbox",
+      "speaker": "lead",
+      "line": "The red lid opened and up came the gold key.",
+      "delivery": "surprised",
+      "phase": "reveal",
+      "action": "find",
+      "anchor": "key|gold|open",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "That metallic rattle meant the key was resting right inside.",
+      "delivery": "dry",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "Almost grabbed the big wooden paperweight instead.",
+      "delivery": "dry",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "line": "I thought you wanted me to lose. I was completely wrong.",
+      "delivery": "warm",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "end",
+      "speaker": "pip",
+      "line": "Good thing we share because that wooden box only held lint.",
+      "delivery": "warm",
+      "phase": "callback",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    }
+  ],
+  "prop": "chest",
+  "theme": "cabin",
+  "mechanic": "decoy",
+  "source": "gemini-3.5-flash-lite",
+  "variation": "original"
+}

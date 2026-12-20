@@ -1,0 +1,138 @@
+{
+  "title": "I Lost the Race by Finishing First",
+  "prop": "key",
+  "question": "How did crossing the finish line first mean I lost the race?",
+  "answer": "The finish line was actually the starting door and my teammate used the key I carried back to slip through and win",
+  "hooks": [
+    "I lost the race by finishing first.",
+    "Crossing the finish line first somehow meant losing.",
+    "Winning the race made me lose instantly."
+  ],
+  "scenes": [
+    {
+      "shot": "run",
+      "speaker": "lead",
+      "delivery": "dry",
+      "cue": "impact",
+      "line": "I lost the race by finishing first."
+    },
+    {
+      "shot": "wide",
+      "speaker": "lead",
+      "delivery": "warm",
+      "cue": "none",
+      "line": "Pip and I had one rule. Get the golden key."
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "delivery": "hushed",
+      "cue": "sparkle",
+      "line": "It waited at the far end of the obstacle course."
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "delivery": "surprised",
+      "cue": "none",
+      "line": "I practiced that route enough to do it backwards."
+    },
+    {
+      "shot": "run",
+      "speaker": "lead",
+      "delivery": "urgent",
+      "cue": "zip",
+      "line": "First jump was clean. Second jump barely made it."
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "delivery": "suspicious",
+      "cue": "silence",
+      "line": "Halfway across, I looked back. No Pip in sight."
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "delivery": "warm",
+      "cue": "none",
+      "line": "Go ahead! I'll save your spot at the starting door."
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "delivery": "dry",
+      "cue": "none",
+      "line": "I figured his internet had finally given up on him."
+    },
+    {
+      "shot": "run",
+      "speaker": "lead",
+      "delivery": "warm",
+      "cue": "none",
+      "line": "So I took my time and celebrated early."
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "delivery": "surprised",
+      "cue": "keys",
+      "line": "I grabbed the key and waited. No victory sound. Nothing."
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "delivery": "dry",
+      "cue": "click",
+      "line": "Just a tiny arrow pointing straight back to start."
+    },
+    {
+      "shot": "door",
+      "speaker": "lead",
+      "delivery": "urgent",
+      "cue": "rise",
+      "line": "The actual finish line was on the other side of that door."
+    },
+    {
+      "shot": "wide",
+      "speaker": "lead",
+      "delivery": "urgent",
+      "cue": "none",
+      "line": "I had to run the entire course again carrying it."
+    },
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "delivery": "suspicious",
+      "cue": "keys",
+      "line": "I put the heavy golden key in the lock."
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "delivery": "warm",
+      "cue": "none",
+      "line": "Thanks for doing all the work. You're my favorite doorman!"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "delivery": "surprised",
+      "cue": "door",
+      "line": "As soon as I turned it, Pip slipped through ahead of me and won."
+    },
+    {
+      "shot": "end",
+      "speaker": "lead",
+      "delivery": "dry",
+      "cue": "silence",
+      "line": "My teammate beat me with zero jumps. Should've read the sign."
+    }
+  ],
+  "theme": "tower",
+  "source": "gemini-3.5-flash-lite",
+  "premise": "I lost the race by finishing first.",
+  "opening": "I lost the race by finishing first.",
+  "edit": "Gemini storyboard with final dialogue and timing edit",
+  "storyboard": "tower-launch"
+}

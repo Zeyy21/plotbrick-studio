@@ -1,0 +1,206 @@
+{
+  "title": "That chest just knocked. From the inside",
+  "opening": "That chest just knocked. From the inside.",
+  "question": "Who knocked from inside the chest?",
+  "answer": "Pip heard me apologize for teasing him. He knocked so I would find him and know he was still there.",
+  "hooks": [
+    "A wooden chest just knocked at me from the inside.",
+    "Our hide-and-seek ended with a locked chest knocking back.",
+    "I knocked on the wood and something knocked right back."
+  ],
+  "arc": {
+    "want": "Find Pip and take back my joke.",
+    "fear": "My teasing made Pip leave.",
+    "mistakenBelief": "I thought the strange thumping from the old chest was just the wind against the hinges.",
+    "evidence": "I knocked once, but the chest answered with the three knocks I asked for.",
+    "choice": "I chose to test the noise directly instead of running back to the cabin alone.",
+    "payoff": "Pip gave away his hiding place to reassure me. I admit how good he is at hiding."
+  },
+  "scenes": [
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "That chest just knocked. From the inside.",
+      "delivery": "surprised",
+      "phase": "hook",
+      "action": "knock1",
+      "anchor": "knock|inside",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "I teased Pip for being the easiest person to find in hide and seek.",
+      "delivery": "urgent",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "hut",
+      "speaker": "lead",
+      "line": "We always met back at the cabin. This time, no Pip.",
+      "delivery": "suspicious",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "What if I’d actually hurt his feelings? Pip, I’m sorry!",
+      "delivery": "hushed",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "Another heavy thump hit the lid. Just the wind again.",
+      "delivery": "dry",
+      "phase": "clue",
+      "action": "knock1",
+      "anchor": "knock|wind",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "We had a code. Pip always copied my knocks.",
+      "delivery": "warm",
+      "phase": "test",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "I tapped the lid twice.",
+      "delivery": "urgent",
+      "phase": "test",
+      "action": "tap2",
+      "anchor": "twice|two|knock",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "Two sharp thuds answered me right through the pine planks.",
+      "delivery": "surprised",
+      "phase": "clue",
+      "action": "knock2",
+      "anchor": "two|back|answer",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "Or was that just my echo? I still felt alone.",
+      "delivery": "suspicious",
+      "phase": "setback",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "Okay. If somebody’s in there, give me three.",
+      "delivery": "hushed",
+      "phase": "choice",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "I leaned closer and tapped just once.",
+      "delivery": "hushed",
+      "phase": "test",
+      "action": "tap1",
+      "anchor": "once|tap",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "Three exact knocks bounced back. An echo cannot do that.",
+      "delivery": "surprised",
+      "phase": "proof",
+      "action": "knock3",
+      "anchor": "three|back",
+      "cue": "none"
+    },
+    {
+      "shot": "reveal",
+      "speaker": "lead",
+      "line": "Pip popped out. I’d never been so glad to lose.",
+      "delivery": "warm",
+      "phase": "reveal",
+      "action": "pop",
+      "anchor": "pip|jump|out",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "I heard you say sorry. That’s why I knocked.",
+      "delivery": "warm",
+      "phase": "reveal",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "Why ruin the best hiding spot in the whole forest?",
+      "delivery": "dry",
+      "phase": "choice",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "You sounded scared. I can’t win like that.",
+      "delivery": "warm",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "line": "Okay, I take it back. You’re really good at hiding.",
+      "delivery": "warm",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "end",
+      "speaker": "pip",
+      "line": "You walked past me nine times. I started counting laps.",
+      "delivery": "dry",
+      "phase": "callback",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    }
+  ],
+  "prop": "chest",
+  "theme": "midnight",
+  "mechanic": "reply",
+  "source": "gemini-3.5-flash-lite",
+  "variation": "original"
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plotbrick Studio · Shareable Hub</title>
+<link rel="icon" href="./plotbrick.svg">
+<link rel="stylesheet" href="./studio.css">
+<script src="./studio-web.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#studio"><img src="./plotbrick.svg" alt=""><span>Plotbrick Studio</span></a>
+<nav aria-label="Workspace"><a href="#studio" data-page="studio"><i data-i="grid"></i>Studio</a><a href="#library" data-page="library"><i data-i="shelf"></i>Library</a><a href="#channel" data-page="channel"><i data-i="palette"></i>Channel kit</a></nav>
+<div class="right"><span id="local"><b></b><span>Shareable</span></span><button id="settings" class="ghost"><i data-i="gear"></i>Setup</button></div>
+</div></header>
+<main class="wrap">
+<div id="error" role="alert" hidden></div>
+<section id="studio">
+<div class="topgrid">
+<article class="hero">
+<div class="hero-copy">
+<div class="eyebrow"><i data-i="spark"></i> ONE-CLICK STUDIO · MAC &amp; WINDOWS</div>
+<h1>Make Roblox shorts</h1>
+<p id="heroNote">Download once, double-click to launch. Same 1080p quality on MacBook &amp; PC.</p>
+<div id="specs"><span><i data-i="vertical"></i>9:16</span><b></b>1080p<b></b><span><i data-i="clock"></i>~1 min</span></div>
+<a class="primary" id="run" href="./Studio-Shareable.zip" download="Studio-Shareable.zip" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px"><i data-i="download"></i><span>Download Studio (.zip)</span></a>
+</div></article>
+<article class="panel schedule">
+<div class="row"><h2><i data-i="repeat"></i>How to start (1 click)</h2></div>
+<p id="dailyNote" style="margin-top:10px;line-height:1.55"><strong>MacBook:</strong> Unzip, then double-click <code>Open Studio.command</code>.<br><strong>Windows:</strong> Unzip, then double-click <code>Open Studio.cmd</code>.</p>
+<div class="when" style="margin-top:14px">
+<div><small>First launch</small><strong style="font-size:1.15rem">Auto-installs everything &amp; opens the dashboard</strong></div>
+</div>
+<div class="row destination"><span>Your own channel</span><button id="destination"><i data-i="gear"></i><span>Mac &amp; PC guide</span><i data-i="chevron"></i></button></div>
+</article>
+</div>
+</section>
+<section id="videos">
+<div class="row sectionhead"><h2 id="videosTitle">Recent episodes</h2>
+<div class="row tools"><label id="find" hidden><i data-i="search"></i><input type="search" placeholder="Search episodes" id="search" aria-label="Search episodes"></label>
+<a class="ghost" href="./Studio-Shareable.zip" download style="text-decoration:none;display:inline-flex;align-items:center;gap:6px"><i data-i="download"></i>Download (.zip)</a><a href="#library" class="more" id="viewAll">View all<i data-i="arrow"></i></a></div></div>
+<div id="grid"></div><p id="empty" class="panel" hidden></p>
+</section>
+<section id="channel" hidden>
+<div class="row sectionhead"><h1>Channel kit</h1><a class="primary" href="./channel-kit.zip" download="channel-kit.zip" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px"><i data-i="download"></i>Download kit</a></div>
+<div class="kitgrid">
+<div class="panel identity"><img src="./avatar.png" alt="Channel avatar"><h2>Plotbrick</h2><p id="handle"></p><small>Example channel kit</small>
+<a href="./avatar.png" download="Plotbrick-avatar.png"><i data-i="download"></i>Profile picture <small>PNG</small></a>
+<a href="./plotbrick.png" download><i data-i="download"></i>Transparent logo <small>PNG</small></a>
+<a href="./plotbrick.svg" download><i data-i="download"></i>Vector logo <small>SVG</small></a>
+</div><div id="bios"></div>
+</div></section>
+</main>
+<footer class="wrap row"><span><i data-i="monitor"></i>Rendering &amp; AI run locally after download · Zero secrets in this site</span></footer>
+<dialog id="modal" aria-labelledby="setTitle"><div class="row dialoghead"><h2 id="setTitle">Quick setup (Mac &amp; Windows)</h2><button class="icon" data-close aria-label="Close"><i data-i="x"></i></button></div>
+<div class="fields">
+<p><strong>1. Download &amp; unzip</strong> <a href="./Studio-Shareable.zip" download>Studio-Shareable.zip</a> (0.5 MB, no secrets or API keys).</p>
+<p><strong>2. Double-click the launcher:</strong><br>
+• <strong>MacBook:</strong> <code>Open Studio.command</code> <em>(first time: right-click → Open if macOS asks)</em>. Auto-installs Homebrew tools, Python, models, native Metal music engine, and opens the dashboard.<br>
+• <strong>Windows:</strong> <code>Open Studio.cmd</code>. Auto-runs setup and opens the dashboard.</p>
+<p><strong>3. Add your own channel &amp; keys:</strong><br>
+• Edit <code>channel/profile.json</code> for your channel name, handle, hashtags &amp; series description.<br>
+• Paste your free-tier Gemini API key &amp; Buffer key inside the local dashboard's <strong>Settings</strong> (stored in macOS Keychain or Windows DPAPI).</p>
+<div class="row line"><strong>Expressive narrator sample</strong><small>Local · Supertonic 3</small></div>
+<audio src="./voice.mp3" controls preload="none" aria-label="Narrator sample"></audio>
+<p style="margin-top:10px;opacity:.8"><em>Quality parity:</em> CPU FFmpeg <code>libx264</code> CRF 18, Supertonic 3 voices, ACE-Step 1.5 music (Metal on Mac / Vulkan on PC), OpenGL 3.3, and <code>Arial Black</code> subtitles produce the same 1080p output on both machines.</p>
+</div>
+<div class="actions"><button class="ghost" data-close>Close</button><a class="primary" href="./Studio-Shareable.zip" download style="text-decoration:none;display:inline-flex;align-items:center;gap:6px">Download Studio (.zip)</a></div></dialog>
+<dialog id="preview" aria-labelledby="title">
+<div class="watch"><img id="playerImg" alt="" style="width:100%;max-height:70vh;object-fit:cover;border-radius:12px">
+<div class="details"><div class="row"><small id="topic"></small><button class="icon" data-close aria-label="Close preview"><i data-i="x"></i></button></div>
+<h2 id="title"></h2><p id="line"></p><p id="question" style="opacity:.8"></p><div id="links"></div>
+</div></div></dialog>
+</body></html>

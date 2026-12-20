@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024">
+<title>Plotbrick</title>
+<defs>
+<linearGradient id="front" x1="0" x2=".9" y1="0" y2=".9"><stop stop-color="#ece1ff"/><stop offset="1" stop-color="#ac80ff"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7542ed"/><stop offset="1" stop-color="#9256fa"/></linearGradient>
+</defs>
+<g transform="rotate(-9 128 128)" stroke="#130e24" stroke-width="9" stroke-linejoin="round">
+<path fill="#b096ff" d="M28 79 103 29Q113 22 130 27L217 53Q231 57 231 72V154Q231 168 222 173L165 223Q155 232 140 227L37 200Q22 196 22 179V96Q22 84 28 79Z"/>
+<path fill="url(#side)" d="M152 115 227 61Q231 66 231 75V156Q231 166 222 174L165 223Q158 228 150 228Z"/>
+<path fill="url(#front)" d="M22 93Q22 76 40 81L140 110Q156 114 156 130V212Q156 233 139 227L37 200Q22 196 22 179Z"/>
+<path fill="#130e24" stroke="none" d="M45 112 75 131V147L45 134ZM132 136 101 139V154L132 158ZM50 153 126 173Q117 205 85 191Q59 182 50 153Z"/>
+<path fill="white" stroke="none" d="M64 157 114 170 109 178 72 168Z"/>
+<path fill="#ffe486" stroke-width="7" d="M184 10 194 36 221 46 194 56 184 82 174 56 147 46 174 36Z"/>
+</g>
+</svg>

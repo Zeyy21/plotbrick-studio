@@ -1,0 +1,205 @@
+{
+  "title": "Pip slid my only holiday gift right back",
+  "opening": "Pip slid my only holiday gift right back.",
+  "question": "Why did Pip refuse the holiday gift I spent months saving for?",
+  "answer": "Pip gave the boots back because my feet were freezing and he wanted us to share them for the walk home.",
+  "hooks": [
+    "Pip slid my only holiday gift right back.",
+    "I bought the best boots and Pip rejected them.",
+    "The gift box opened and Pip gave it back."
+  ],
+  "arc": {
+    "want": "To repay Pip for saving me from the freezing snow last winter.",
+    "fear": "That Pip thinks my gift is worthless or hates my taste.",
+    "mistakenBelief": "I thought Pip rejected the boots because he didn't want them.",
+    "evidence": "Pip noticed my freezing socks and refused to let me walk home unprotected.",
+    "choice": "We split the single pair of boots so we can both hop home.",
+    "payoff": "One boot and one sock each makes our snowy journey a shared adventure instead of a lonely cold hike."
+  },
+  "scenes": [
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "line": "Pip slid my only holiday gift right back.",
+      "delivery": "surprised",
+      "phase": "hook",
+      "action": "return",
+      "anchor": "back|return|gift|present",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "Last winter, Pip lent me his boots for the walk home.",
+      "delivery": "warm",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "pipfeet",
+      "speaker": "lead",
+      "line": "He walked the whole way in socks so I wouldn’t freeze.",
+      "delivery": "hushed",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "Inside was one pair of boots. That was all I could afford.",
+      "delivery": "urgent",
+      "phase": "stakes",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "I thought he’d love them. He wouldn’t even open the box.",
+      "delivery": "dry",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "line": "I pushed it back. Come on, Pip. They’re yours.",
+      "delivery": "urgent",
+      "phase": "test",
+      "action": "offer",
+      "anchor": "pushed|slid|take|gave",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "I can't take this from you.",
+      "delivery": "warm",
+      "phase": "test",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "Pip slid the box back a second time.",
+      "delivery": "suspicious",
+      "phase": "setback",
+      "action": "return",
+      "anchor": "back|again|second",
+      "cue": "none"
+    },
+    {
+      "shot": "hero",
+      "speaker": "lead",
+      "line": "Do you honestly hate my present that much?",
+      "delivery": "surprised",
+      "phase": "setback",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "What are you going to wear home?",
+      "delivery": "hushed",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "feet",
+      "speaker": "lead",
+      "line": "I looked down. My socks were already soaking through.",
+      "delivery": "dry",
+      "phase": "clue",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "face",
+      "speaker": "lead",
+      "line": "My toes enjoy freezing solid for fun.",
+      "delivery": "dry",
+      "phase": "choice",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "I kept giving it back because your feet are freezing.",
+      "delivery": "warm",
+      "phase": "reveal",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "object",
+      "speaker": "lead",
+      "line": "I opened the box. Two boots. Four freezing feet.",
+      "delivery": "surprised",
+      "phase": "proof",
+      "action": "open",
+      "anchor": "opened|box|boots",
+      "cue": "none"
+    },
+    {
+      "shot": "pair",
+      "speaker": "lead",
+      "line": "We'll just wear one boot each.",
+      "delivery": "urgent",
+      "phase": "choice",
+      "action": "split",
+      "anchor": "one|each|share|split",
+      "cue": "none"
+    },
+    {
+      "shot": "buddy",
+      "speaker": "pip",
+      "line": "That's a terrible fashion statement.",
+      "delivery": "dry",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "bothfeet",
+      "speaker": "lead",
+      "line": "One boot and one sock is elite winter style.",
+      "delivery": "warm",
+      "phase": "proof",
+      "action": "",
+      "anchor": "",
+      "cue": "none"
+    },
+    {
+      "shot": "end",
+      "speaker": "lead",
+      "line": "We hopped all the way home together.",
+      "delivery": "warm",
+      "phase": "callback",
+      "action": "hop",
+      "anchor": "hop|home",
+      "cue": "none"
+    }
+  ],
+  "prop": "gift",
+  "theme": "gift",
+  "mechanic": "boots",
+  "source": "gemini-3.5-flash-lite"
+}
